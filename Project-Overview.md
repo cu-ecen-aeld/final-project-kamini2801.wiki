@@ -49,4 +49,4 @@ The wiki page for basic Buildroot build
   * Email: kamini.budke@colorado.edu
 
 # Project Schedule
-You can view the project schedule [Project Schedule](https://github.com/cu-ecen-aeld/final-project-kamini2801/wiki/Project-Schedule)
+You can view the [Project Schedule](https://github.com/cu-ecen-aeld/final-project-kamini2801/wiki/Project-Schedule)
