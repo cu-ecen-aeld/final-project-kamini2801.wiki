@@ -1,0 +1,26 @@
+## Helpful markdown links:
+[Organizing information with tables](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables)
+
+## Status Icons
+Please use these status icons for the status column:
+
+:x: Not started (Issue should include DoD)
+
+:heavy_check_mark: Complete (Issue should contain detail about implementation, DoD in description should be up to date)
+
+:heavy_plus_sign: In Progress (Issue have up to date DoD, should contain detail about status)
+
+:red_circle: Blocked (Issue should include DoD and contain link to blocker)
+
+## Project Backlog
+
+| Milestone  | Status | Owner | Issue |
+| ------------- | ------------- | ------------- | ------------- |
+| Sprint 1  | :x:| Sanish  | BBB Hardware Bring up with Buildroot | 
+| Sprint 1  | :x:| Kamini  | Simple Module test | 
+| Sprint 2  | :x:| Sanish  | Tx single character | 
+| Sprint 2  | :x:| Sanish  | Simple Module test |
+| Sprint 2  | :x:| Kamini  | Rx single character | 
+| Sprint 2  | :x:| Kamini  | Circular Buffer modification | 
+| Sprint 3  | :x:| Sanish  | Integrate buffer to handle strings |
+| Sprint 3  | :x:| Sanish  | Interrupt Handling |  
