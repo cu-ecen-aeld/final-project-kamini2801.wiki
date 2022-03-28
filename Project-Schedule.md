@@ -16,7 +16,7 @@ Please use these status icons for the status column:
 
 | Milestone  | Status | Owner | Issue |
 | ------------- | ------------- | ------------- | ------------- |
-| Sprint 1  | :x:| Sanish  | [BBB Hardware Bring up with Buildroo](https://github.com/cu-ecen-aeld/final-project-kamini2801/issues/4)| 
+| Sprint 1  | :x:| Sanish  | [BBB Hardware Bring up with Buildroot](https://github.com/cu-ecen-aeld/final-project-kamini2801/issues/4)| 
 | Sprint 1  | :x:| Kamini  | [Load test modules to verify functionality](https://github.com/cu-ecen-aeld/final-project-kamini2801/issues/3) | 
 | Sprint 2  | :x:| Sanish  | Tx single character | 
 | Sprint 2  | :x:| Sanish  | Simple Module test |
