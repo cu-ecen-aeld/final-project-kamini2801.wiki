@@ -27,8 +27,8 @@ We are using Buildroot as the build system in our project
 We are using Beaglebone Black for our project
 
 # Open Source Projects Used
-[Buildroot](https://buildroot.org/)
-Reference for UART driver can be found [here](https://alexrhodes.io/blog/post/22/)
+* [Buildroot](https://buildroot.org/)
+* Reference for UART driver can be found [here](https://alexrhodes.io/blog/post/22/)
 
 # Previously Discussed Content
 1. Device Driver concepts
