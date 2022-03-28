@@ -7,8 +7,9 @@ Device drivers are software interfaces that provide communication between user s
 1. To create a basic echo application for testing the custom UART driver.
 
 
-## Stretched Goals
+## Stretch Goals
 The following goals are subject to change over the course of the project -
+1. Implement a server client application to transfer data received over UART
 1. Use ioctl to modify UART driver configuration
 1. Implement multiple Device Access
 
