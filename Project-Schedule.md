@@ -22,5 +22,5 @@ Please use these status icons for the status column:
 | Sprint 2  | :x:| Sanish  | Simple Module test |
 | Sprint 2  | :x:| Kamini  | Rx single character | 
 | Sprint 2  | :x:| Kamini  | Circular Buffer modification | 
-| Sprint 3  | :x:| Sanish  | Integrate buffer to handle strings |
+| Sprint 3  | :x:| Kamini  | Integrate buffer to handle strings |
 | Sprint 3  | :x:| Sanish  | Interrupt Handling |  
