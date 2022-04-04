@@ -16,8 +16,9 @@ Please use these status icons for the status column:
 
 | Milestone  | Status | Owner | Issue |
 | ------------- | ------------- | ------------- | ------------- |
-| Sprint 1  | :heavy_plus_sign:| Sanish  | [BBB Hardware Bring up with Buildroot](https://github.com/cu-ecen-aeld/final-project-kamini2801/issues/4)| 
-| Sprint 1  | :heavy_plus_sign:| Kamini  | [Load test modules to verify functionality](https://github.com/cu-ecen-aeld/final-project-kamini2801/issues/3) | 
+| Sprint 1  | :heavy_check_mark:| Sanish  | [BBB Hardware Bring up with Buildroot](https://github.com/cu-ecen-aeld/final-project-kamini2801/issues/4)| 
+| Sprint 1  | :heavy_check_mark:| Kamini  | [Load test modules to verify functionality](https://github.com/cu-ecen-aeld/final-project-kamini2801/issues/3) | 
+| Sprint 1  | :heavy_check_mark:| Sanish  | [SSH into Beaglebone](https://github.com/cu-ecen-aeld/final-project-sanishkharade/issues/1)|
 | Sprint 2  | :x:| Sanish  | Tx single character | 
 | Sprint 2  | :x:| Sanish  | Simple Module test |
 | Sprint 2  | :x:| Kamini  | Rx single character | 
