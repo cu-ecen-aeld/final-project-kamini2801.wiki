@@ -20,8 +20,8 @@ Please use these status icons for the status column:
 | Sprint 1  | :heavy_check_mark:| Kamini  | [Load test modules to verify functionality](https://github.com/cu-ecen-aeld/final-project-kamini2801/issues/3) | 
 | Sprint 1  | :heavy_check_mark:| Sanish  | [SSH into Beaglebone](https://github.com/cu-ecen-aeld/final-project-sanishkharade/issues/1)|
 | Sprint 2  | :heavy_plus_sign:| Sanish  | [Implementing Device Tree Source](https://github.com/cu-ecen-aeld/final-project-sanishkharade/issues/3) | 
-| Sprint 2  | :x:| Sanish  | [Transmit single character](https://github.com/cu-ecen-aeld/final-project-sanishkharade/issues/4) |
-| Sprint 2  | :x:| Kamini  | [Receive single character](https://github.com/cu-ecen-aeld/final-project-kamini2801/issues/6) | 
+| Sprint 2  | :heavy_plus_sign:| Sanish  | [Transmit single character](https://github.com/cu-ecen-aeld/final-project-sanishkharade/issues/4) |
+| Sprint 2  | :heavy_plus_sign:| Kamini  | [Receive single character](https://github.com/cu-ecen-aeld/final-project-kamini2801/issues/6) | 
 | Sprint 2  | :heavy_plus_sign:| Kamini  | [Circular Buffer modification](https://github.com/cu-ecen-aeld/final-project-kamini2801/issues/7) | 
 | Sprint 3  | :x:| Kamini  | Integrate buffer to handle strings |
 | Sprint 3  | :x:| Sanish  | Interrupt Handling |  
