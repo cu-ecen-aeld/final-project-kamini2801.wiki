@@ -23,5 +23,8 @@ Please use these status icons for the status column:
 | Sprint 2  | :heavy_check_mark:| Sanish  | [Transmit single character](https://github.com/cu-ecen-aeld/final-project-sanishkharade/issues/4) |
 | Sprint 2  | :heavy_check_mark:| Kamini  | [Receive single character](https://github.com/cu-ecen-aeld/final-project-kamini2801/issues/6) | 
 | Sprint 2  | :heavy_check_mark:| Kamini  | [Circular Buffer modification](https://github.com/cu-ecen-aeld/final-project-kamini2801/issues/7) | 
-| Sprint 3  | :x:| Kamini  | Integrate buffer to handle strings |
-| Sprint 3  | :x:| Sanish  | Interrupt Handling |  
+| Sprint 2  | :heavy_check_mark:| Kamini  | [Socket communication between BBB and host system]() | 
+| Sprint 3  | :x:| Kamini  | [Socket application to communicate between two BBBs]() |
+| Sprint 3  | :x:| Sanish  | [Basic GPIO Application to control LEDs]() |
+| Sprint 3  | :x:| Kamini  | [UART application to test the developed custom driver]() |
+| Sprint 3  | :x:| Sanish  | [Integrate socket and UART application to demonstrate full system functionality]() |
