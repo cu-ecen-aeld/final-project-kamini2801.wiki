@@ -45,8 +45,8 @@ We are using Beaglebone Black for our project
 NA
 
 # Source Code Organization
-* Buildroot Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-kamini2801
-* Application/Driver Code will be hosted at https://github.com/cu-ecen-aeld/final-project-sanishkharade
+* Buildroot Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-sanishkharade
+* Application/Driver Code will be hosted at https://github.com/cu-ecen-aeld/final-project-kamini2801
 
 # Group Overview
 * Sanish Kharade (Embedded Firmware Engineer) (Email: sanish.kharade@colorado.edu)
