@@ -24,7 +24,7 @@ Please use these status icons for the status column:
 | Sprint 2  | :heavy_check_mark:| Sanish  | [Transmit single character over UART driver](https://github.com/cu-ecen-aeld/final-project-sanishkharade/issues/4) |
 | Sprint 2  | :heavy_check_mark:| Kamini  | [Circular Buffer modification](https://github.com/cu-ecen-aeld/final-project-kamini2801/issues/7) | 
 | Sprint 2  | :heavy_check_mark:| Kamini  | [Socket communication between BBB and host system](https://github.com/cu-ecen-aeld/final-project-kamini2801/issues/8) | 
-| Sprint 3  | :heavy_plus_sign:| Sanish  | [Interface LED using GPIO drivers](https://github.com/cu-ecen-aeld/final-project-sanishkharade/issues/5) |
-| Sprint 3  | :heavy_plus_sign:| Kamini  | [Socket application to communicate between two BBBs](https://github.com/cu-ecen-aeld/final-project-kamini2801/issues/9) |
-| Sprint 3  | :x:| Kamini  | [UART application to test the developed custom driver](https://github.com/cu-ecen-aeld/final-project-kamini2801/issues/10) |
-| Sprint 3  | :x:| Sanish  | [Integrate socket and UART application to demonstrate full system functionality](https://github.com/cu-ecen-aeld/final-project-sanishkharade/issues/6) |
+| Sprint 3  | :heavy_check_mark:| Sanish  | [Interface LED using GPIO drivers](https://github.com/cu-ecen-aeld/final-project-sanishkharade/issues/5) |
+| Sprint 3  | :heavy_check_mark:| Kamini  | [Socket application to communicate between two BBBs](https://github.com/cu-ecen-aeld/final-project-kamini2801/issues/9) |
+| Sprint 3  | :heavy_check_mark:| Kamini  | [UART application to test the developed custom driver](https://github.com/cu-ecen-aeld/final-project-kamini2801/issues/10) |
+| Sprint 3  | :heavy_check_mark:| Sanish  | [Integrate socket and UART application to demonstrate full system functionality](https://github.com/cu-ecen-aeld/final-project-sanishkharade/issues/6) |
