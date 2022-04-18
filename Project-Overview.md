@@ -21,7 +21,7 @@ The following goals are subject to change over the course of the project -
 
 
 ## Block Diagram
-![](https://github.com/cu-ecen-aeld/final-project-sanishkharade/blob/master/images/AESD-Project-Block-Diagram.png)
+![](https://github.com/cu-ecen-aeld/final-project-sanishkharade/blob/master/images/AESD-Project-Block-Diagram-final.png)
 
 # Target Build System
 We are using Buildroot as the build system in our project
