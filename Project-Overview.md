@@ -1,6 +1,8 @@
 # Overview
 Device drivers are software interfaces that provide communication between user space and the physical hardware. In Linux, device drivers are generally in the form of Loadable Kernel Modules. This project aims to understand and employ the minimal firmware requirements for developing a fully functional UART driver for the Beaglebone black. The process involves end-to-end development from hardware interfacing to registering devices and testing the same over an echo application. The goal is to ensure that seamless communication is established over the custom driver which is equipped with interrupt handling to increase responsiveness and function at industry standards.
 
+We used this custom UART driver combined with a socket application to create an authentication system for password verification. 
+
 ## Project Goals
 1. To build a custom linux image using buildroot.
 1. To implement a basic custom UART driver for the Beaglebone black board.
@@ -35,11 +37,13 @@ We are using Beaglebone Black for our project
 1. Device Driver concepts
 1. Buffer Handling
 1. Custom linux image using buildroot 
+1. Socket Application
 
 # New Content
 1. Hardware-level configuration of UART driver
 1. Device Tree Source Files 
 1. Interrupt Handling for Device Drivers
+1. GPIO driver interfacing with Beaglebone Black
 
 # Shared Material
 NA
@@ -53,11 +57,13 @@ NA
   * BBB Hardware bringup with buildroot
   * Transmission of Characters
   * Interrupt Handling
+  * GPIO driver interfacing
 
 * Kamini Budke (Embedded Firmware Engineer) (Email: kamini.budke@colorado.edu)
   * Loading Test modules to verify bringup functionality
   * Reception of Characters
   * Circular Buffer Modification
+  * Socket Application
 
 
 # Project Schedule
