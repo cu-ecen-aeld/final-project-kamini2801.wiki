@@ -11,7 +11,8 @@ We used this custom UART driver combined with a socket application to create an 
 
 ## Stretch Goals
 The following goals are subject to change over the course of the project -
-1. Implement a server client application to transfer data received over UART
+1. Implement a server client application to transfer data received over UART (completed)
+1. To interface GPIO drivers for Beaglebone Black (completed)
 1. Use ioctl to modify UART driver configuration
 1. Implement multiple Device Access
 
